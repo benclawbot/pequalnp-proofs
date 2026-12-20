@@ -1,5 +1,8 @@
 # pequalnp proofs
 
+![P vs NP Proofs · Project House](assets/project-house-research-hero.webp)
+
+
 Lean 4 proofs about computational complexity, each one machine-checked. The site that shows
 what is checked and what is not: https://pequalnp.com
 
